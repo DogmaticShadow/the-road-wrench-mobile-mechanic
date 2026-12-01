@@ -140,7 +140,7 @@ ${issueDescription}
 });
 
 // ── Catch-all: serve index.html for any unknown route ───────────────────────
-app.get('*', (req, res) => {
+app.use((req, res) => {
   res.sendFile(path.join(__dirname, 'index.html'));
 });
 

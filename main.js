@@ -165,7 +165,7 @@
       };
 
       try {
-        const res  = await fetch('/send-quote', {
+        const res  = await fetch('/.netlify/functions/send-quote', {
           method:  'POST',
           headers: { 'Content-Type': 'application/json' },
           body:    JSON.stringify(payload),
